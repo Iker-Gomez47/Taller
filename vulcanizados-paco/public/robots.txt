@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vulcanizados-paco.pages.dev/sitemap.xml
