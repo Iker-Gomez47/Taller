@@ -4,7 +4,7 @@ export const tallerData = {
   descripcion:
     "Más de 25 años al servicio del conductor en Pamplona. Reparación experta de pinchazos mediante vulcanizado tradicional, cambio y equilibrado de neumáticos de primeras marcas, y servicios de mecánica rápida con total garantía.",
   contacto: {
-    direccion: "Calle Marcelo Celayeta, 45, 31014 Pamplona, Navarra (Barrio de La Rochapea)",
+    direccion: "C. Errotazar, 36, 31014 Pamplona, Navarra",
     zona: "Barrio de La Rochapea, Pamplona",
     telefono: "948 21 00 99",
     telefonoLlamada: "tel:+34948210099",
@@ -13,13 +13,15 @@ export const tallerData = {
     whatsappEnlace:
       "https://wa.me/34600123456?text=Hola%20Vulcanizados%20Paco%2C%20quisiera%20pedir%20cita%20o%20consultar%20un%20presupuesto.",
     email: "contacto@vulcanizadospaco.es",
-    googleMapsUrl: "https://maps.google.com/?q=La+Rochapea+Pamplona"
+    googleMapsQuery: "Vulcanizados Paco, C. Errotazar, 36, 31014 Pamplona, Navarra",
+    googleMapsUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Vulcanizados Paco, C. Errotazar, 36, 31014 Pamplona, Navarra")}`
   },
   horarios: {
-    lunesAViernes: "08:30 - 13:30 / 15:30 - 19:30",
-    sabados: "09:00 - 13:00 (Mañanas)",
+    lunesAViernes: "8:00 – 13:00",
+    sabados: "Cerrado",
     domingos: "Cerrado",
-    textoResumen: "Lunes a Viernes: 8:30 a 13:30 y 15:30 a 19:30 | Sábados: 9:00 a 13:00"
+    nota: "El horario puede variar en festivos.",
+    textoResumen: "Lunes a viernes: 8:00 – 13:00 | Sábado y domingo: Cerrado"
   },
   ventajas: [
     {

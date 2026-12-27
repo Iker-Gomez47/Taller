@@ -61,14 +61,21 @@ export default function App() {
               ))}
             </div>
 
-            <div className="mt-5 flex flex-col gap-4 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-5 sm:flex-row sm:items-center">
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-[#FFF7ED] text-[#B45309]">
-                <ShieldCheck className="h-6 w-6" />
-              </span>
-              <div>
-                <p className="text-xs font-bold uppercase tracking-wider text-[#B45309]">Experiencia local</p>
-                <p className="mt-1 text-sm leading-6 text-[#0F172A]">{tallerData.descripcion}</p>
+            <div className="mt-5 grid gap-5 md:grid-cols-2 md:items-stretch">
+              <div className="flex flex-col justify-center gap-4 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-5 sm:flex-row sm:items-center">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-[#FFF7ED] text-[#B45309]">
+                  <ShieldCheck className="h-6 w-6" />
+                </span>
+                <div>
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#B45309]">Experiencia local</p>
+                  <p className="mt-1 text-sm leading-6 text-[#0F172A]">{tallerData.descripcion}</p>
+                </div>
               </div>
+              <img
+                src="/images/taller-fachada.jpg"
+                alt="Fachada y entrada del taller de neumáticos"
+                className="aspect-video w-full rounded-lg border border-[#E2E8F0] object-cover object-center"
+              />
             </div>
           </div>
         </section>
@@ -93,7 +100,7 @@ export default function App() {
                         <p className="text-xs font-bold uppercase tracking-wide text-[#475569]">Dirección</p>
                         <p className="mt-1 text-sm font-medium leading-6">{tallerData.contacto.direccion}</p>
                         <a href={tallerData.contacto.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="mt-1 inline-flex items-center gap-1 text-sm font-semibold text-[#1D4ED8] hover:underline">
-                          Indicaciones <ArrowUpRight className="h-4 w-4" />
+                          Cómo llegar <ArrowUpRight className="h-4 w-4" />
                         </a>
                       </div>
                     </div>
@@ -102,7 +109,8 @@ export default function App() {
                       <div>
                         <p className="text-xs font-bold uppercase tracking-wide text-[#475569]">Horario</p>
                         <p className="mt-1 text-sm leading-6">Lunes a viernes: {tallerData.horarios.lunesAViernes}</p>
-                        <p className="text-sm leading-6">Sábados: {tallerData.horarios.sabados}</p>
+                        <p className="text-sm leading-6">Sábado y domingo: {tallerData.horarios.sabados}</p>
+                        <p className="mt-1 text-xs leading-5 text-[#475569]">{tallerData.horarios.nota}</p>
                       </div>
                     </div>
                     <div className="flex gap-3">
@@ -127,7 +135,7 @@ export default function App() {
 
               <iframe
                 title={`Mapa de ${tallerData.nombre} en ${tallerData.contacto.zona}`}
-                src={`https://maps.google.com/maps?q=${encodeURIComponent(tallerData.contacto.direccion)}&output=embed`}
+                src={`https://maps.google.com/maps?q=${encodeURIComponent(tallerData.contacto.googleMapsQuery)}&output=embed`}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
                 className="min-h-72 w-full border-0 lg:min-h-full"

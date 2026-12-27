@@ -2,15 +2,18 @@ import { ArrowDown, MessageCircle } from 'lucide-react'
 import { tallerData } from '../data/taller'
 
 export default function Hero() {
-  // Sustituye la URL por /images/hero.jpg cuando haya una foto propia del taller.
-  const heroImage = 'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=2200&q=85'
+  const heroFallback = 'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=2200&q=85'
 
   return (
     <section className="relative flex min-h-[75vh] scroll-mt-16 items-center overflow-hidden bg-[#0F172A] text-white">
-      <div
+      <img
         aria-hidden="true"
-        className="absolute inset-0 bg-cover bg-center"
-        style={{ backgroundImage: `url('${heroImage}')` }}
+        src="/images/hero.jpg"
+        onError={(event) => {
+          event.currentTarget.onerror = null
+          event.currentTarget.src = heroFallback
+        }}
+        className="absolute inset-0 h-full w-full object-cover object-center"
       />
       <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-r from-[#0F172A]/90 via-[#0F172A]/80 to-[#0F172A]/60" />
 
