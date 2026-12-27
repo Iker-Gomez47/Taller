@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://taller.vulcanizados-juan.workers.dev/
+Sitemap: https://taller.vulcanizados-juan.workers.dev/sitemap.xml
