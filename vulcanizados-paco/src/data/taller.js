@@ -1,5 +1,5 @@
 export const tallerData = {
-  nombre: "Vulcanizados Paco",
+  nombre: "Vulcanizados Juan",
   lema: "Tu taller especialista en neumáticos y mecánica rápida en La Rochapea",
   descripcion:
     "Más de 25 años al servicio del conductor en Pamplona. Reparación experta de pinchazos mediante vulcanizado tradicional, cambio y equilibrado de neumáticos de primeras marcas, y servicios de mecánica rápida con total garantía.",
@@ -11,10 +11,10 @@ export const tallerData = {
     whatsapp: "+34 600 12 34 56",
     whatsappNumero: "34600123456",
     whatsappEnlace:
-      "https://wa.me/34600123456?text=Hola%20Vulcanizados%20Paco%2C%20quisiera%20pedir%20cita%20o%20consultar%20un%20presupuesto.",
+      "https://wa.me/34600123456?text=Hola%20Vulcanizados%20Juan%2C%20quisiera%20pedir%20cita%20o%20consultar%20un%20presupuesto.",
     email: "contacto@vulcanizadospaco.es",
-    googleMapsQuery: "Vulcanizados Paco, C. Errotazar, 36, 31014 Pamplona, Navarra",
-    googleMapsUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Vulcanizados Paco, C. Errotazar, 36, 31014 Pamplona, Navarra")}`
+    googleMapsQuery: "Vulcanizados Juan, C. Errotazar, 36, 31014 Pamplona, Navarra",
+    googleMapsUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Vulcanizados Juan, C. Errotazar, 36, 31014 Pamplona, Navarra")}`
   },
   horarios: {
     lunesAViernes: "8:00 – 13:00",

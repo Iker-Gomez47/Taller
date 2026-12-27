@@ -37,7 +37,7 @@ export default function QuoteCalculator({ preselectedService }) {
   const maxPrice = roundToTen((service.max * quantity + rimSupplement) * vehicleMultiplier)
   const priceRange = `${formatPrice(minPrice)} - ${formatPrice(maxPrice)}`
   const whatsappText = [
-    'Hola, quisiera consultar este presupuesto orientativo para Vulcanizados Paco:',
+    'Hola, quisiera consultar este presupuesto orientativo para Vulcanizados Juan:',
     `Vehículo: ${vehicle}${vehicleDetails.trim() ? ` (${vehicleDetails.trim()})` : ''}`,
     `Servicio: ${service.title}`,
     ...(service.perWheel ? [`Cantidad: ${wheelCount} ruedas`, `Tamaño de llanta: ${rimSize}`] : []),

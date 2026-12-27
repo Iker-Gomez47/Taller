@@ -18,11 +18,11 @@ export default function Navbar() {
           {/* Logo Tipográfico */}
           <a href="#" className="flex items-center gap-3 group">
             <div className="flex h-10 w-10 items-center justify-center rounded-md bg-[#1D4ED8] text-xl font-black text-white transition-transform group-hover:scale-105">
-              P
+              J
             </div>
             <div className="flex flex-col">
               <span className="text-base font-black tracking-tight text-[#0F172A] sm:text-lg">
-                VULCANIZADOS <span className="text-[#1D4ED8]">PACO</span>
+                VULCANIZADOS <span className="text-[#1D4ED8]">JUAN</span>
               </span>
               <span className="text-[10px] font-medium uppercase tracking-wider text-[#475569]">
                 La Rochapea · Pamplona
