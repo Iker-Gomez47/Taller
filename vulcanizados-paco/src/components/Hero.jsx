@@ -23,10 +23,10 @@ export default function Hero() {
             Taller de neumáticos · La Rochapea, Pamplona
           </p>
           <h1 className="max-w-3xl text-4xl font-black leading-tight text-white sm:text-5xl lg:text-6xl">
-            Neumáticos y mecánica rápida, sin rodeos.
+            Taller mecánico en la Rochapea
           </h1>
           <p className="mt-5 max-w-2xl text-base leading-7 text-slate-100 sm:text-lg">
-            {tallerData.nombre}: {tallerData.lema}. Vulcanizado, cambio de ruedas y atención cercana en tu barrio.
+            {tallerData.nombre}: neumáticos y mecánica rápida en Pamplona, con vulcanizado, cambio de ruedas y atención cercana en tu barrio.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a

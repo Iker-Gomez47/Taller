@@ -10,10 +10,10 @@ export default function Services({ onSelectService }) {
         <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <p className="mb-2 text-sm font-bold uppercase tracking-wider text-[#1D4ED8]">Servicios del taller</p>
-            <h2 className={sectionHeading}>Neumáticos y mecánica rápida</h2>
+            <h2 className={sectionHeading}>Neumáticos en Pamplona y mecánica rápida</h2>
           </div>
           <p className="max-w-xl text-sm leading-6 text-[#475569]">
-            Soluciones profesionales para tu vehículo, con atención cercana en La Rochapea.
+            Soluciones profesionales para tu vehículo en nuestro taller mecánico de la Rochapea.
           </p>
         </div>
 

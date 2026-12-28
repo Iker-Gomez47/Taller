@@ -46,7 +46,7 @@ export default function App() {
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="mb-8 max-w-2xl">
               <p className="mb-2 text-sm font-bold uppercase tracking-wider text-[#1D4ED8]">Confianza y experiencia</p>
-              <h2 className={sectionHeading}>Un taller de confianza en tu barrio</h2>
+              <h2 className={sectionHeading}>Tu taller mecánico de confianza en la Rochapea</h2>
             </div>
 
             <div className="grid gap-4 md:grid-cols-3">
