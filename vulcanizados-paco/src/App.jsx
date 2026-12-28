@@ -8,6 +8,7 @@ import {
   ShieldCheck,
 } from 'lucide-react'
 import Hero from './components/Hero'
+import Faq from './components/Faq'
 import Navbar from './components/Navbar'
 import QuoteCalculator from './components/QuoteCalculator'
 import Reveal from './components/Reveal'
@@ -27,8 +28,15 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#F8FAFC] text-[#0F172A] selection:bg-[#1D4ED8] selection:text-white">
+      <a
+        href="#contenido"
+        className="sr-only z-[60] rounded-md bg-white px-4 py-3 font-semibold text-[#0F172A] focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:outline-2 focus:outline-offset-2 focus:outline-[#1D4ED8]"
+      >
+        Saltar al contenido
+      </a>
       <Navbar />
 
+      <main id="contenido">
       <Reveal>
         <Hero />
       </Reveal>
@@ -74,11 +82,18 @@ export default function App() {
               <img
                 src="/images/taller-fachada.jpg"
                 alt="Fachada y entrada del taller de neumáticos"
+                width="960"
+                height="540"
+                loading="lazy"
                 className="aspect-video w-full rounded-lg border border-[#E2E8F0] object-cover object-center"
               />
             </div>
           </div>
         </section>
+      </Reveal>
+
+      <Reveal>
+        <Faq />
       </Reveal>
 
       <Reveal>
@@ -127,7 +142,7 @@ export default function App() {
                   <a href={tallerData.contacto.telefonoLlamada} className="inline-flex flex-1 items-center justify-center gap-2 rounded-md border border-[#E2E8F0] px-4 py-3 text-sm font-bold text-[#0F172A] transition-colors hover:bg-[#F8FAFC]">
                     <Phone className="h-4 w-4 text-[#1D4ED8]" /> Llamar
                   </a>
-                  <a href={tallerData.contacto.whatsappEnlace} target="_blank" rel="noopener noreferrer" className="inline-flex flex-1 items-center justify-center gap-2 rounded-md bg-[#D97706] px-4 py-3 text-sm font-bold text-white transition-colors hover:bg-[#B45309]">
+                  <a href={tallerData.contacto.whatsappEnlace} target="_blank" rel="noopener noreferrer" className="inline-flex flex-1 items-center justify-center gap-2 rounded-md bg-[#B45309] px-4 py-3 text-sm font-bold text-white transition-colors hover:bg-[#92400E] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D4ED8]">
                     <MessageCircle className="h-4 w-4" /> Pedir cita
                   </a>
                 </div>
@@ -144,6 +159,7 @@ export default function App() {
           </div>
         </section>
       </Reveal>
+      </main>
 
       <Reveal>
         <footer className="border-t border-[#E2E8F0] bg-white py-5">

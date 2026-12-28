@@ -8,7 +8,11 @@ export default function Hero() {
     <section className="relative flex min-h-[75vh] scroll-mt-16 items-center overflow-hidden bg-[#0F172A] text-white">
       <img
         aria-hidden="true"
+        alt=""
         src="/images/hero.jpg"
+        width="1024"
+        height="498"
+        fetchPriority="high"
         onError={(event) => {
           event.currentTarget.onerror = null
           event.currentTarget.src = heroFallback
@@ -33,7 +37,7 @@ export default function Hero() {
               href={tallerData.contacto.whatsappEnlace}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#D97706] px-5 py-3.5 text-sm font-bold text-white transition-colors hover:bg-[#B45309]"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#B45309] px-5 py-3.5 text-sm font-bold text-white transition-colors hover:bg-[#92400E] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
             >
               <MessageCircle className="h-5 w-5" /> Pedir cita por WhatsApp
             </a>

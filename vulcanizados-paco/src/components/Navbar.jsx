@@ -8,6 +8,7 @@ export default function Navbar() {
   const navLinks = [
     { name: 'Servicios', href: '#servicios' },
     { name: 'Confianza', href: '#por-que-elegirnos' },
+    { name: 'Preguntas frecuentes', href: '#preguntas-frecuentes' },
     { name: 'Ubicación', href: '#ubicacion' },
   ]
 
@@ -57,7 +58,7 @@ export default function Navbar() {
               href={tallerData.contacto.whatsappEnlace}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-md bg-[#D97706] px-4 py-2.5 text-sm font-bold text-white transition-colors hover:bg-[#B45309]"
+              className="inline-flex items-center gap-2 rounded-md bg-[#B45309] px-4 py-2.5 text-sm font-bold text-white transition-colors hover:bg-[#92400E] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D4ED8]"
             >
               <Calendar className="w-4 h-4" />
               <span>Pedir Cita</span>
@@ -70,7 +71,9 @@ export default function Navbar() {
               type="button"
               onClick={() => setIsOpen(!isOpen)}
               className="rounded-md p-2 text-[#475569] transition-colors hover:bg-[#F1F5F9] hover:text-[#0F172A]"
-              aria-label="Abrir menú"
+              aria-label={isOpen ? 'Cerrar menú de navegación' : 'Abrir menú de navegación'}
+              aria-expanded={isOpen}
+              aria-controls="navegacion-movil"
             >
               {isOpen ? <X className="h-6 w-6 text-[#1D4ED8]" /> : <Menu className="h-6 w-6" />}
             </button>
@@ -79,43 +82,45 @@ export default function Navbar() {
       </div>
 
       {/* Menú Móvil */}
-      {isOpen && (
-        <div className="space-y-4 border-t border-[#E2E8F0] bg-white px-4 pb-6 pt-4 md:hidden">
-          <nav className="flex flex-col space-y-3">
-            {navLinks.map((link) => (
-              <a
-                key={link.name}
-                href={link.href}
-                onClick={() => setIsOpen(false)}
-                className="rounded-md px-3 py-2 text-base font-medium text-[#475569] transition-colors hover:bg-[#F8FAFC] hover:text-[#1D4ED8]"
-              >
-                {link.name}
-              </a>
-            ))}
-          </nav>
-
-          <div className="pt-2 flex flex-col gap-3">
+      <div
+        id="navegacion-movil"
+        hidden={!isOpen}
+        className="space-y-4 border-t border-[#E2E8F0] bg-white px-4 pb-6 pt-4 md:hidden"
+      >
+        <nav className="flex flex-col space-y-3">
+          {navLinks.map((link) => (
             <a
-              href={tallerData.contacto.telefonoLlamada}
-              className="flex items-center justify-center gap-2 rounded-md border border-[#E2E8F0] py-2.5 text-sm font-semibold text-[#0F172A]"
-            >
-              <Phone className="h-4 w-4 text-[#1D4ED8]" />
-              Llamar al {tallerData.contacto.telefono}
-            </a>
-
-            <a
-              href={tallerData.contacto.whatsappEnlace}
-              target="_blank"
-              rel="noopener noreferrer"
+              key={link.name}
+              href={link.href}
               onClick={() => setIsOpen(false)}
-              className="flex items-center justify-center gap-2 rounded-md bg-[#D97706] py-3 text-sm font-bold text-white transition-colors hover:bg-[#B45309]"
+              className="rounded-md px-3 py-2 text-base font-medium text-[#475569] transition-colors hover:bg-[#F8FAFC] hover:text-[#1D4ED8]"
             >
-              <Calendar className="w-4 h-4" />
-              Pedir Cita
+              {link.name}
             </a>
-          </div>
+          ))}
+        </nav>
+
+        <div className="pt-2 flex flex-col gap-3">
+          <a
+            href={tallerData.contacto.telefonoLlamada}
+            className="flex items-center justify-center gap-2 rounded-md border border-[#E2E8F0] py-2.5 text-sm font-semibold text-[#0F172A]"
+          >
+            <Phone className="h-4 w-4 text-[#1D4ED8]" />
+            Llamar al {tallerData.contacto.telefono}
+          </a>
+
+          <a
+            href={tallerData.contacto.whatsappEnlace}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => setIsOpen(false)}
+            className="flex items-center justify-center gap-2 rounded-md bg-[#B45309] py-3 text-sm font-bold text-white transition-colors hover:bg-[#92400E] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D4ED8]"
+          >
+            <Calendar className="w-4 h-4" />
+            Pedir Cita
+          </a>
         </div>
-      )}
+      </div>
     </header>
   )
 }
